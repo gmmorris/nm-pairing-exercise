@@ -106,8 +106,8 @@ Once we start, we'll be working on this feature together.
 
 ### User Story
 
-**As a** data analyst
-**I want** the sample processor to accept timestamps in ISO 8601 format
+**As a** Data Analyst  
+**I want** the sample processor to accept timestamps in ISO 8601 format  
 **So that** I can process data from our new laboratory systems without manual conversion
 
 #### Background
