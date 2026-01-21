@@ -1,0 +1,58 @@
+{
+    "torbayUuid": "40521e31-a215-497f-88a1-96833c2a610e",
+    "torbayVersion": "2.0.0",
+    "torbayHash": "33b171929ad59e9331f051de0fac2989d438f3f2",
+    "result": {
+        "customerId": "C01234",
+        "customerName": "Nature Metrics UK Digital",
+        "projects": [
+            {
+                "projectId": "PROJ01234",
+                "runId": "ZG000001",
+                "projectName": "Example Project Name",
+                "projectDetails": {
+                    "projectStartDate": "12/31/2025",
+                    "countries": [
+                        "UNITED_KINGDOM"
+                    ]
+                },
+                "assays": [
+                    {
+                        "assayId": "Leray1",
+                        "assayName": "Invertebrates"
+                    }
+                ],
+                "features": [
+                    {
+                        "featureKey": "speciesdetector",
+                        "featureName": "Species detector"
+                    }
+                ],
+                "samples": [
+                    {
+                        "sampleId": "55191_3",
+                        "customerSampleId": "Rocky JunKyard A",
+                        "kitBarcode": "ASI-01-12448",
+                        "location": {
+                            "coordinates": "57.889304,-5.182286",
+                            "type": "Point"
+                        },
+                        "sampleCollectedDateTime": "2025-01-13T14:32:00Z",
+                        "sampleProcessedDateTime": "2025-01-20T14:32:00Z"
+                    },
+                    {
+                        "sampleId": "55191_2",
+                        "customerSampleId": "Rocky JunKyard B",
+                        "kitBarcode": "ASI-01-12449",
+                        "location": {
+                            "coordinates": "57.789304,-5.182286",
+                            "type": "Point"
+                        },
+                        "sampleCollectedDateTime": "2025-01-14T12:32:00Z",
+                        "sampleProcessedDateTime": "2025-01-25T12:32:00Z"
+                    }
+                ]
+            }
+        ]
+    }
+}
