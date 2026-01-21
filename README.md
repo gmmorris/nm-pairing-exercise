@@ -5,6 +5,10 @@ Thank you for joining us for this journey.
 
 This is a working Go application that processes laboratory sample data from JSON to CSV. Our goal is to collaboratively enhance this application to support a new data format while maintaining backward compatibility.
 
+## Before You Start
+
+Read the [CANDIDATE_GUIDE.md](CANDIDATE_GUIDE.md) for important information about the exercise and how to prepare before the call.
+
 ## Getting Started
 
 First, familiarise yourself with the existing codebase:
